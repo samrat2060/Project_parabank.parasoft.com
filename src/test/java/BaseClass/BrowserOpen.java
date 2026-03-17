@@ -21,6 +21,8 @@ public class BrowserOpen {
 		if (browser.equalsIgnoreCase("chrome")) {
 			System.setProperty("webdriver.chrome.driver",
 					"D:\\browser\\chromedriver-win64 (1)\\chromedriver-win64\\chromedriver.exe");
+			
+//			WebDriverManager.chromedriver();
 
 			driver = new ChromeDriver();
 		} else if (browser.equalsIgnoreCase("edge")) {
