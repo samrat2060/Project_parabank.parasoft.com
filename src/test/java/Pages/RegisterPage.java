@@ -5,7 +5,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
-public class registerPage {
+public class RegisterPage {
 	
 	WebDriver driver;
 	
@@ -35,7 +35,7 @@ public class registerPage {
 	
 	@FindBy (xpath="//h1[text()='Signing up is easy!']") private WebElement getRegistrationTitle;
 	
-	public registerPage(WebDriver driver) {
+	public RegisterPage(WebDriver driver) {
 		this.driver=driver;
 		PageFactory.initElements(driver, this);
 	}
