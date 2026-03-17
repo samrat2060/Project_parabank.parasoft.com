@@ -3,14 +3,14 @@ package Tests;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import BaseClass.BrowserOpen;
-import Pages.registerPage;
+import Pages.RegisterPage;
 
 public class testRegisterPage extends BrowserOpen {
-	registerPage registerPage = null;
+	RegisterPage registerPage = null;
 
 	@Test
 	public void RegisterTest() {
-		registerPage = new registerPage(driver);
+		registerPage = new RegisterPage(driver);
 		registerPage.setRegisterLink();
 
 		String title = registerPage.setTitle();
