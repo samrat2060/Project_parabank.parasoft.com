@@ -6,7 +6,7 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 public class ForgotPage {
-
+    // forgot page
 	WebDriver driver;
 
 	@FindBy(xpath = "//a[contains(text(),\"Forgot login info?\")]")

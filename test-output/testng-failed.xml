@@ -1,38 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite thread-count="2" parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <listeners>
-    <listener class-name="listeners.TestListener"/>
-  </listeners>
-  <test thread-count="2" parallel="tests" name="EdgeTest(failed)">
-    <parameter name="browser" value="edge"/>
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Tests.testRegisterPage">
+      <class name="Tests.testForgotLogin">
         <methods>
           <include name="setUp"/>
-          <include name="RegisterTest"/>
+          <include name="ForgotLogin"/>
           <include name="tearDown"/>
         </methods>
-      </class> <!-- Tests.testRegisterPage -->
+      </class> <!-- Tests.testForgotLogin -->
     </classes>
-  </test> <!-- EdgeTest(failed) -->
-  <test thread-count="2" parallel="tests" name="ChromeTest(failed)">
-    <parameter name="browser" value="chrome"/>
-    <classes>
-      <class name="Tests.testRegisterPage">
-        <methods>
-          <include name="setUp"/>
-          <include name="RegisterTest"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- Tests.testRegisterPage -->
-      <class name="Tests.testLoginPage">
-        <methods>
-          <include name="LoginTest"/>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- Tests.testLoginPage -->
-    </classes>
-  </test> <!-- ChromeTest(failed) -->
-</suite> <!-- Failed suite [Suite] -->
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
